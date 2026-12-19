@@ -1,114 +1,100 @@
-<p align="center">
-  <img src="./flylabs-logo.png" width="180" alt="Fly Labs Development Logo" />
-</p>
+<div align="center">
 
-<h1 align="center">👋 Hey, I'm Kyx</h1>
+<a href="https://flylabs.cl"><img src="./assets/banner.svg" width="100%" alt="Kyx, desarrollador en Fly Labs. Webs, sistemas para negocios, apps para Windows y recursos para FiveM."></a>
 
-<p align="center">
-  <b>FiveM Developer • Lua • Frontend • Custom Systems</b>
-</p>
+[![Web](https://img.shields.io/badge/flylabs.cl-06181e?style=for-the-badge&logo=googlechrome&logoColor=65ded5)](https://flylabs.cl)
+[![Descargar Fly Hub](https://img.shields.io/github/v/release/NotKyx/fly-hub?style=for-the-badge&label=Fly%20Hub&labelColor=06181e&color=0b7a75)](https://github.com/NotKyx/fly-hub/releases/latest)
+[![Cotizar un proyecto](https://img.shields.io/badge/Cotizar_un_proyecto-0b7a75?style=for-the-badge)](https://flylabs.cl/#cotizar)
 
-<p align="center">
-  Developer at <b>Fly Labs Development</b> 🚀
-</p>
+</div>
 
-<p align="center">
-  Building clean, optimized and practical resources for FiveM communities.
-</p>
+Soy **Kyx**, desarrollador en **[Fly Labs](https://flylabs.cl)**. Hago webs, software a medida y automatizaciones para negocios, además de apps para Windows y recursos para servidores de FiveM.
 
----
+## Pruébalo ahora
 
-## 👨‍💻 About Me
+Estas demos se abren en el navegador, sin instalar nada ni crear una cuenta.
 
-I'm **Kyx**, a developer and part of **Fly Labs Development**.
+| Demo | Qué puedes hacer |
+|:--|:--|
+| 🎨 **[Fly Hub 4](https://flylabs.cl/demo/flyhub/)** | Cambiar colores, efectos y escenas de un PC simulado |
+| 🍔 **[Tienda online](https://flylabs.cl/demo/?vista=tienda)** | Recorrer la carta de un local, como lo haría un cliente |
+| 📊 **[Sistema gastronómico](https://flylabs.cl/demo/?vista=sistema)** | Ver el mismo local por dentro, con datos ficticios |
 
-I'm mainly focused on creating custom systems and resources for **FiveM**, building scripts that are optimized, clean and useful for RP communities.
+## Fly Hub
 
-I enjoy working on both backend logic and modern user interfaces, combining **Lua development** with frontend technologies.
+<a href="https://flylabs.cl/demo/flyhub/"><img src="https://raw.githubusercontent.com/NotKyx/fly-hub/main/docs/img/inicio.png" width="100%" alt="Pantalla principal de Fly Hub con la vista previa del PC, los efectos y los componentes"></a>
 
-- 🔧 Custom **FiveM scripts & systems**
-- 🎮 Working with **QBCore, Qbox & ESX**
-- ⚡ Focused on performance and optimized code
-- 🎨 Modern and responsive **NUI interfaces**
-- 🧩 Custom framework integrations
-- 🚀 Part of **Fly Labs Development**
-- 📚 Always learning and improving
-- 🤝 Open to interesting projects and collaborations
+Controla las luces RGB de la placa, la gráfica y la memoria RAM desde una sola app para Windows. Es gratis, no pide cuenta y no tiene telemetría. Está en pruebas y mejora constante.
 
----
+**[Descargar](https://github.com/NotKyx/fly-hub/releases/latest)** · [Probar la demo](https://flylabs.cl/demo/flyhub/) · [Ver el repositorio](https://github.com/NotKyx/fly-hub)
 
-## 🛠️ Tech Stack
+<details>
+<summary><b>Ver más pantallas</b></summary>
+<br>
 
-### 🔙 Backend
+| Cada memoria con su efecto | La placa, zona por zona |
+|:--|:--|
+| <img src="https://raw.githubusercontent.com/NotKyx/fly-hub/main/docs/img/componente.png" alt="Efecto de lluvia con dos colores en memorias vinculadas"> | <img src="https://raw.githubusercontent.com/NotKyx/fly-hub/main/docs/img/zonas.png" alt="Zonas de la placa base con un efecto distinto en cada una"> |
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+</details>
 
-### 🌐 Frontend
+## Qué hago
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+<details open>
+<summary><b>Webs y software para negocios</b></summary>
+<br>
 
-### 🎮 FiveM
+| Plan | Para qué sirve |
+|:--|:--|
+| **Cardinal** | Página web con tu marca: landing, web corporativa, catálogo o portafolio |
+| **Link** | Software de gestión: inventario, clientes, agenda, ventas y paneles |
+| **Aether** | Sistema gastronómico completo, listo para usar |
+| **Lumina** | Sistema gastronómico hecho a la medida del local |
 
-![FiveM](https://img.shields.io/badge/FiveM-FF6F00?style=for-the-badge&logo=fivem&logoColor=white)
-![QBCore](https://img.shields.io/badge/QBCore-Custom_Scripts-5865F2?style=for-the-badge)
-![Qbox](https://img.shields.io/badge/Qbox-Development-5865F2?style=for-the-badge)
-![ESX](https://img.shields.io/badge/ESX-Development-5865F2?style=for-the-badge)
+La automatización se puede sumar a cualquier plan. Todo se cotiza según el proyecto: **[mira los planes](https://flylabs.cl/#planes)**.
 
----
+</details>
 
-## 🚀 What I Build
+<details>
+<summary><b>Apps para Windows</b></summary>
+<br>
 
-```text
-FiveM Development
-├── Custom Systems
-├── Gameplay Scripts
-├── Server Utilities
-├── NUI Interfaces
-├── Framework Integrations
-├── Quality of Life Systems
-└── Custom RP Features
-```
+Aplicaciones de escritorio en Rust y Tauri, con instalador y actualizaciones firmadas por Fly Labs. [Fly Hub](https://github.com/NotKyx/fly-hub) es la primera: conoce su [historial de cambios](https://github.com/NotKyx/fly-hub/blob/main/CHANGELOG.md) o [pide un componente](https://github.com/NotKyx/fly-hub/issues/new/choose).
 
-> **Clean systems. Good performance. Better player experience.**
+</details>
 
----
+<details>
+<summary><b>Recursos para FiveM</b></summary>
+<br>
 
-## 📊 GitHub Stats
+Sistemas y scripts en Lua para comunidades de rol, con interfaces NUI e integraciones para **QBCore**, **Qbox** y **ESX**.
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=notkyx&theme=tokyonight" />
-</p>
+</details>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=notkyx&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=notkyx&theme=tokyonight" />
-</p>
+## Tecnologías
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=notkyx&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=notkyx&theme=tokyonight&utcOffset=0" />
-</p>
+| Área | Herramientas |
+|:--|:--|
+| **Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B7A93?logo=tailwindcss&logoColor=white) |
+| **Servidor y datos** | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) |
+| **Escritorio** | ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=black) |
+| **FiveM** | ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white) ![FiveM](https://img.shields.io/badge/FiveM-F40552?logo=fivem&logoColor=white) |
 
----
+## Hablemos
 
-## 📬 Contact
+¿Tienes una idea, aunque recién esté comenzando? [Cuéntame qué necesitas](https://flylabs.cl/#cotizar) y le damos forma.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Discord-whois.axj-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord whois.axj" />
-  <a href="mailto:flylabs@outlook.com">
-    <img src="https://img.shields.io/badge/Email-flylabs%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email flylabs@outlook.com" />
-  </a>
-  <img src="https://img.shields.io/badge/Website-Coming_Soon-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website Coming Soon" />
-</p>
+[![Correo](https://img.shields.io/badge/flylabs%40outlook.com-0078D4?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:flylabs@outlook.com)
+![Discord: whois.axj](https://img.shields.io/badge/Discord-whois.axj-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
----
+<details>
+<summary><b>🇬🇧 In English</b></summary>
+<br>
 
-<p align="center">
-  <b>Kyx</b> • Fly Labs Development<br>
-  <i>Always building. Always improving.</i>
-</p>
+I'm **Kyx**, a developer at **[Fly Labs](https://flylabs.cl)** in Chile. I build websites, custom business software, Windows apps and FiveM resources.
+
+- **[Fly Hub](https://github.com/NotKyx/fly-hub)**: control your PC's RGB lighting from one free Windows app. [Try it in your browser](https://flylabs.cl/demo/flyhub/).
+
+Have a project in mind? Write to [flylabs@outlook.com](mailto:flylabs@outlook.com).
+
+</details>
