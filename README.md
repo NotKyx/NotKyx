@@ -80,6 +80,15 @@ Sistemas y scripts en Lua para comunidades de rol, con interfaces NUI e integrac
 | **Escritorio** | ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=black) |
 | **FiveM** | ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white) ![FiveM](https://img.shields.io/badge/FiveM-F40552?logo=fivem&logoColor=white) |
 
+## Estadísticas
+
+<div align="center">
+
+<a href="https://github.com/NotKyx?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotKyx&amp;layout=compact&amp;langs_count=8&amp;locale=es&amp;bg_color=06181e&amp;title_color=65ded5&amp;text_color=f3f8fc&amp;border_color=31505a" height="165" alt="Lenguajes más usados en mis repositorios públicos"></a>
+<a href="https://github.com/NotKyx"><img src="https://streak-stats.demolab.com?user=NotKyx&amp;locale=es&amp;background=06181e&amp;border=31505a&amp;ring=65ded5&amp;fire=d4c6ff&amp;currStreakLabel=65ded5&amp;currStreakNum=f3f8fc&amp;sideNums=f3f8fc&amp;sideLabels=b1c7d0&amp;dates=b1c7d0&amp;stroke=31505a" height="165" alt="Contribuciones totales y rachas en GitHub"></a>
+
+</div>
+
 ## Hablemos
 
 ¿Tienes una idea, aunque recién esté comenzando? [Cuéntame qué necesitas](https://flylabs.cl/#cotizar) y le damos forma.
