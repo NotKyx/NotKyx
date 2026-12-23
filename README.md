@@ -4,6 +4,7 @@
 
 [![Web](https://img.shields.io/badge/flylabs.cl-06181e?style=for-the-badge&logo=googlechrome&logoColor=65ded5)](https://flylabs.cl)
 [![Descargar Fly Hub](https://img.shields.io/github/v/release/NotKyx/fly-hub?style=for-the-badge&label=Fly%20Hub&labelColor=06181e&color=0b7a75)](https://github.com/NotKyx/fly-hub/releases/latest)
+[![Descargar Fly Wave](https://img.shields.io/github/v/release/NotKyx/fly-wave?style=for-the-badge&label=Fly%20Wave&labelColor=06181e&color=0b7a75)](https://github.com/NotKyx/fly-wave/releases/latest)
 [![Cotizar un proyecto](https://img.shields.io/badge/Cotizar_un_proyecto-0b7a75?style=for-the-badge)](https://flylabs.cl/#cotizar)
 
 </div>
@@ -38,6 +39,26 @@ Controla las luces RGB de la placa, la gráfica y la memoria RAM desde una sola 
 
 </details>
 
+## Fly Wave
+
+<a href="https://github.com/NotKyx/fly-wave"><img src="https://raw.githubusercontent.com/NotKyx/fly-wave/main/docs/img/inicio.webp" width="100%" alt="Inicio de Fly Wave con mezclas, artistas, la biblioteca y los controles de reproducción"></a>
+
+Un reproductor de Spotify rápido y nativo para Windows, hecho en Rust. Trae el DJ de Spotify, letras en pantalla completa y ecualizador para los archivos de tu PC, y se actualiza solo. Es gratis y no tiene telemetría; necesita Spotify Premium. Está en pruebas y mejora constante.
+
+**[Descargar](https://github.com/NotKyx/fly-wave/releases/latest)** · [Ver el repositorio](https://github.com/NotKyx/fly-wave)
+
+<details>
+<summary><b>Ver más pantallas</b></summary>
+<br>
+
+| La letra, a pantalla completa | Pídele música al DJ |
+|:--|:--|
+| <img src="https://raw.githubusercontent.com/NotKyx/fly-wave/main/docs/img/letra.webp" alt="Letra sincronizada con la línea actual destacada"> | <img src="https://raw.githubusercontent.com/NotKyx/fly-wave/main/docs/img/dj.webp" alt="Panel del DJ con un pedido escrito y su respuesta"> |
+
+<sub>Capturas con canciones y artistas inventados. Fly Wave es independiente y no está afiliado a Spotify AB.</sub>
+
+</details>
+
 ## Qué hago
 
 <details open>
@@ -59,7 +80,10 @@ La automatización se puede sumar a cualquier plan. Todo se cotiza según el pro
 <summary><b>Apps para Windows</b></summary>
 <br>
 
-Aplicaciones de escritorio en Rust y Tauri, con instalador y actualizaciones firmadas por Fly Labs. [Fly Hub](https://github.com/NotKyx/fly-hub) es la primera: conoce su [historial de cambios](https://github.com/NotKyx/fly-hub/blob/main/CHANGELOG.md) o [pide un componente](https://github.com/NotKyx/fly-hub/issues/new/choose).
+Aplicaciones de escritorio en Rust, con instalador y actualizaciones firmadas por Fly Labs.
+
+- **[Fly Hub](https://github.com/NotKyx/fly-hub)**, para las luces RGB: conoce su [historial de cambios](https://github.com/NotKyx/fly-hub/blob/main/CHANGELOG.md) o [pide un componente](https://github.com/NotKyx/fly-hub/issues/new/choose).
+- **[Fly Wave](https://github.com/NotKyx/fly-wave)**, para escuchar Spotify: mira [sus versiones](https://github.com/NotKyx/fly-wave/releases) o [reporta un problema](https://github.com/NotKyx/fly-wave/issues/new).
 
 </details>
 
@@ -103,6 +127,7 @@ Sistemas y scripts en Lua para comunidades de rol, con interfaces NUI e integrac
 I'm **Kyx**, a developer at **[Fly Labs](https://flylabs.cl)** in Chile. I build websites, custom business software, Windows apps and FiveM resources.
 
 - **[Fly Hub](https://github.com/NotKyx/fly-hub)**: control your PC's RGB lighting from one free Windows app. [Try it in your browser](https://flylabs.cl/demo/flyhub/).
+- **[Fly Wave](https://github.com/NotKyx/fly-wave)**: a fast, native Spotify player for Windows with the DJ built in. Free, Spotify Premium required.
 
 Have a project in mind? Write to [flylabs@outlook.com](mailto:flylabs@outlook.com).
 
